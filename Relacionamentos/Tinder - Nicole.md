@@ -1,7 +1,7 @@
 # Tinder - Nicole
 **Criado em:** 2026-11-18
 **Plataforma:** Tinder → Instagram (@rusalqs)
-**Estágio:** 3 → 4 (ela topou "aula prática" de ver o Órion ao vivo)
+**Estágio:** 4 - Convite aceito (livre todo fim de semana, falta definir dia e lugar)
 **Tags:** #relacionamentos #qingsheng
 
 ---
@@ -52,3 +52,5 @@ Provavelmente real: selo de verificação, sardas, fios soltos, granulação de 
 - 2026-11-19 09:11: mandei "aula prática... vai ter que me mostrar o Órion ao vivo um dia" + "vc é de que parte de rp?" + "Três Marias não fazem parte do Órion?". Ela: "combinado entãoo 🙌🙌"; mora "perto do shopping" (não tem noção de localização); explicou que as Três Marias são um asterismo (disse que não fazem parte do Órion).
 - 2026-11-19 09:51: mandei "um dia quero ver você explicando isso pessoalmente, você parece o tipo de pessoa que fica animada falando do que gosta" + perguntei noites livres. Ela: "meudeus eu fico... infelizmente sou mt falante💔"; tem fins de semana livres e entra de férias em poucos dias ("amém jesus"). Mora perto do Ribeirão Shopping.
 - 2026-11-19 ~10:20: perfil dela sumiu do Tinder de novo (conversa segue no Instagram).
+- 2026-11-19 19:36: faz pedagogia na Estácio (semipresencial); trabalha (por isso demorou), pediu desculpas; conhece Sertãozinho mas nunca foi. Tatuagem = trecho de música que ela ama. Sobre eu ser mais de escutar: "Ufa, que alívio, vai ter que me aguentar 🙏".
+- 2026-11-19 21:55: perguntei do trabalho e convidei: "bora marcar a aula prática do Órion? esse sábado ou o próximo?". 22:43 ela: trabalha com crianças pequenas em escola; "o burnout vem 💔"; está livre todo fim de semana ("não saio de casa mesmo"), "qualquer dia que ficar melhor pra você tá ótimo". → CONVITE ACEITO.

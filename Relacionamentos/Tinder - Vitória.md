@@ -31,6 +31,8 @@
 **Instagram**
 - Qua 18/11, 20:53 eu: "Oii kkkk" / "vc torce pra algum time, ti vendo meu time empatando com o CORITIBA"
 - Qua 18/11, 21:39 ela: "Aah eu não torço pra nem um" (~46 min, sem pergunta de volta)
+- Qui 19/11, 08:18 eu: "Bom dia! kkkk tá certa, futebol só serve pra passar raiva" / "vi no tinder q vc tem gato, como ele chama? aqui tem 3 que mandam na casa"
+- Qui 19/11, 22:14 ela (~14h depois, coerente com "demoro pra responder"): "Vixi tenho Vários" / "Boa noite" / "Tudo bem??" (perguntou de mim)
 
 ## Leitura
 - Bom sinal: ela riu da abertura e **ela mesma pediu o Instagram** e seguiu.
@@ -39,10 +41,11 @@
 - Ela avisa que demora pra responder: não cobrar resposta rápida.
 - Ela quer algo sério: evitar papo muito sexual/apelativo no começo.
 
-## Próxima mensagem sugerida (19/11)
-> kkkk tá certa, futebol só serve pra passar raiva
-> vi no tinder q vc tem gato, como ele chama? aqui tem 3 que mandam na casa
+## Próxima mensagem sugerida (20/11)
+> bom dia! tudo sim, e vc?
+> vários kkkk então vc ganha de mim, mas aposto q tem um favorito q vc finge q não tem
 
 ## Pendências
 - [ ] Ver um episódio de Bem-vindo a Derry pra ter assunto real
-- [ ] Anotar a resposta dela sobre o gato
+- [x] Resposta sobre o gato: tem vários
+- [ ] Descobrir os nomes / o favorito
