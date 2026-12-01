@@ -54,3 +54,20 @@ Provavelmente real: selo de verificação, sardas, fios soltos, granulação de 
 - 2026-11-19 ~10:20: perfil dela sumiu do Tinder de novo (conversa segue no Instagram).
 - 2026-11-19 19:36: faz pedagogia na Estácio (semipresencial); trabalha (por isso demorou), pediu desculpas; conhece Sertãozinho mas nunca foi. Tatuagem = trecho de música que ela ama. Sobre eu ser mais de escutar: "Ufa, que alívio, vai ter que me aguentar 🙏".
 - 2026-11-19 21:55: perguntei do trabalho e convidei: "bora marcar a aula prática do Órion? esse sábado ou o próximo?". 22:43 ela: trabalha com crianças pequenas em escola; "o burnout vem 💔"; está livre todo fim de semana ("não saio de casa mesmo"), "qualquer dia que ficar melhor pra você tá ótimo". → CONVITE ACEITO.
+
+## Do que ela gosta (pelos reposts do Instagram, 2026-11-23)
+- **Cinema clássico / Old Hollywood**: anos 1920-40, Gilda (Rita Hayworth), comédias antigas (já estavam no Tinder)
+- **Harry Potter**: posts sobre Hogwarts, Merope e Tom Riddle (lado mais sombrio da saga)
+- **Estética vintage / "thought daughter"**: renda, roupas antigas, livros, café, Kafka, Jane Birkin, journaling, "girlhood"
+- **Gatos**: vários memes de gato laranja; foi no café de gatos
+- **Música**: sintetizadores/estúdio; já citou Cocteau Twins, Deftones, Kedr Livanskiy
+- **Filmes de romance**: repostou "Casa Comigo?" (Leap Year, Amy Adams)
+- **Raízes ucranianas/eslavas**: memes em russo/ucraniano, "POV: descobre que sou ucraniana"
+- **Humor**: memes absurdos (cachorro perdido, sapato), "angry daughter", "fazer uma vida inteira na cabeça às 3h"
+- **Filmes pesados**: Zero Day (personagem favorito Cal Gabriel → "c.g" no status do WhatsApp)
+
+### Ganchos de conversa
+- Perguntar a casa de Hogwarts dela / personagem favorito de HP
+- Filme clássico favorito (Gilda? outro?)
+- Trocar fotos de gatos (eu tenho 3)
+- Casa Comigo? → filme de romance favorito
